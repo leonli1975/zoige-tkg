@@ -1,0 +1,8311 @@
+[
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "has_residency",
+    "object": "res_summer_visitor",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "inhabits",
+    "object": "hab_wetland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "has_body_size",
+    "object": "size_large",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "has_protection",
+    "object": "prot_I",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "has_residency",
+    "object": "res_resident",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "inhabits",
+    "object": "hab_mountain",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "has_body_size",
+    "object": "size_large",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "has_protection",
+    "object": "prot_I",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "has_residency",
+    "object": "res_summer_visitor",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "inhabits",
+    "object": "hab_grassland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "has_body_size",
+    "object": "size_medium",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "has_protection",
+    "object": "prot_I",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "has_residency",
+    "object": "res_summer_visitor",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "inhabits",
+    "object": "hab_grassland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "has_body_size",
+    "object": "size_medium",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "has_protection",
+    "object": "prot_II",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "has_residency",
+    "object": "res_resident",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "inhabits",
+    "object": "hab_grassland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "has_body_size",
+    "object": "size_small",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "has_protection",
+    "object": "prot_II",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "has_residency",
+    "object": "res_summer_visitor",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "inhabits",
+    "object": "hab_mountain",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "has_body_size",
+    "object": "size_medium",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "has_protection",
+    "object": "prot_II",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "has_residency",
+    "object": "res_resident",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "inhabits",
+    "object": "hab_mountain",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "has_body_size",
+    "object": "size_large",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "has_protection",
+    "object": "prot_II",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "has_residency",
+    "object": "res_resident",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "inhabits",
+    "object": "hab_grassland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "has_body_size",
+    "object": "size_medium",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "has_residency",
+    "object": "res_resident",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "inhabits",
+    "object": "hab_grassland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "has_body_size",
+    "object": "size_small",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "has_residency",
+    "object": "res_resident",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "inhabits",
+    "object": "hab_grassland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "has_body_size",
+    "object": "size_small",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "has_protection",
+    "object": "prot_II",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "has_residency",
+    "object": "res_summer_visitor",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "inhabits",
+    "object": "hab_wetland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "has_body_size",
+    "object": "size_medium",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "has_residency",
+    "object": "res_summer_visitor",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "inhabits",
+    "object": "hab_wetland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "has_body_size",
+    "object": "size_medium",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "has_residency",
+    "object": "res_summer_visitor",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "inhabits",
+    "object": "hab_grassland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "has_body_size",
+    "object": "size_large",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "has_protection",
+    "object": "prot_II",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "has_residency",
+    "object": "res_passage_migrant",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "inhabits",
+    "object": "hab_wetland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "has_body_size",
+    "object": "size_large",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "has_protection",
+    "object": "prot_I",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "has_residency",
+    "object": "res_summer_visitor",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "inhabits",
+    "object": "hab_wetland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "has_body_size",
+    "object": "size_medium",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "has_protection",
+    "object": "prot_II",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "has_residency",
+    "object": "res_passage_migrant",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "inhabits",
+    "object": "hab_wetland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "has_body_size",
+    "object": "size_small",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "has_protection",
+    "object": "prot_II",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "has_residency",
+    "object": "res_summer_visitor",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "inhabits",
+    "object": "hab_wetland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "has_body_size",
+    "object": "size_small",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "has_residency",
+    "object": "res_summer_visitor",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "inhabits",
+    "object": "hab_wetland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "has_body_size",
+    "object": "size_small",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "has_residency",
+    "object": "res_passage_migrant",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "inhabits",
+    "object": "hab_wetland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "has_body_size",
+    "object": "size_small",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "has_residency",
+    "object": "res_passage_migrant",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "inhabits",
+    "object": "hab_wetland",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "has_body_size",
+    "object": "size_large",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "has_protection",
+    "object": "prot_II",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_voltage",
+    "object": "volt_110",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruotang",
+    "predicate": "has_voltage",
+    "object": "volt_110",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruotang",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_anmai",
+    "predicate": "has_voltage",
+    "object": "volt_110",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_anmai",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_aji",
+    "predicate": "has_voltage",
+    "object": "volt_35",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_aji",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heishang",
+    "predicate": "has_voltage",
+    "object": "volt_10",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heishang",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heize",
+    "predicate": "has_voltage",
+    "object": "volt_10",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heize",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heimai",
+    "predicate": "has_voltage",
+    "object": "volt_10",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heimai",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruoa",
+    "predicate": "has_voltage",
+    "object": "volt_10",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruoa",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ehu",
+    "predicate": "has_voltage",
+    "object": "volt_10",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ehu",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_manqiong",
+    "predicate": "has_voltage",
+    "object": "volt_10",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_manqiong",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_manka",
+    "predicate": "has_voltage",
+    "object": "volt_10",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_manka",
+    "predicate": "located_in",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "anti_bird_baffle",
+    "predicate": "targets_fault",
+    "object": "fault_droppings_flashover",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "anti_bird_baffle",
+    "predicate": "has_type",
+    "object": "meas_type_physical_barrier",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "targets_fault",
+    "object": "fault_nest_shorting",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "has_type",
+    "object": "meas_type_attractant",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "smart_deterrent",
+    "predicate": "targets_fault",
+    "object": "fault_perching",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "smart_deterrent",
+    "predicate": "has_type",
+    "object": "meas_type_deterrent",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "hd_video",
+    "predicate": "targets_fault",
+    "object": "fault_behavior_tracking",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "hd_video",
+    "predicate": "has_type",
+    "object": "meas_type_monitoring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "dynamic_spikes",
+    "predicate": "targets_fault",
+    "object": "fault_perching",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "dynamic_spikes",
+    "predicate": "has_type",
+    "object": "meas_type_physical_barrier",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "rotating_deterrent",
+    "predicate": "targets_fault",
+    "object": "fault_perching",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "rotating_deterrent",
+    "predicate": "has_type",
+    "object": "meas_type_deterrent",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "insulation_sleeve",
+    "predicate": "targets_fault",
+    "object": "fault_body_shorting",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "insulation_sleeve",
+    "predicate": "has_type",
+    "object": "meas_type_physical_barrier",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "acoustic_deterrent",
+    "predicate": "targets_fault",
+    "object": "fault_flocking",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "acoustic_deterrent",
+    "predicate": "has_type",
+    "object": "meas_type_deterrent",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "An_noctua",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "present_in",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "migrates_through",
+    "object": "reg_zoige",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruotang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heishang",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_heimai",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "nests_on",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "threatens",
+    "object": "line_ruoa",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "causes",
+    "object": "fault_nest_shorting",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "causes",
+    "object": "fault_body_shorting",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Co_corax",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Pi_pica",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "causes",
+    "object": "fault_droppings_flashover",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 6,
+    "end_year": 6
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "threatens",
+    "object": "line_aji",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "competes_with",
+    "object": "Bu_hemilasius",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "competes_with",
+    "object": "Fa_tinnunculus",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "competes_with",
+    "object": "Bu_hemilasius",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "dynamic_spikes",
+    "predicate": "deployed_on",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": null
+  },
+  {
+    "subject": "dynamic_spikes",
+    "predicate": "deployed_on",
+    "object": "line_ruotang",
+    "start_year": 3,
+    "end_year": null
+  },
+  {
+    "subject": "dynamic_spikes",
+    "predicate": "deployed_on",
+    "object": "line_anmai",
+    "start_year": 3,
+    "end_year": null
+  },
+  {
+    "subject": "smart_deterrent",
+    "predicate": "deployed_on",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": 6
+  },
+  {
+    "subject": "hd_video",
+    "predicate": "deployed_on",
+    "object": "line_ruozhen",
+    "start_year": 3,
+    "end_year": null
+  },
+  {
+    "subject": "anti_bird_baffle",
+    "predicate": "deployed_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "deployed_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "smart_deterrent",
+    "predicate": "deployed_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "hd_video",
+    "predicate": "deployed_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "dynamic_spikes",
+    "predicate": "deployed_on",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "anti_bird_baffle",
+    "predicate": "deployed_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "deployed_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "smart_deterrent",
+    "predicate": "deployed_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "hd_video",
+    "predicate": "deployed_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "dynamic_spikes",
+    "predicate": "deployed_on",
+    "object": "line_ruotang",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "anti_bird_baffle",
+    "predicate": "deployed_on",
+    "object": "line_anmai",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "deployed_on",
+    "object": "line_anmai",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "smart_deterrent",
+    "predicate": "deployed_on",
+    "object": "line_anmai",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "hd_video",
+    "predicate": "deployed_on",
+    "object": "line_anmai",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "dynamic_spikes",
+    "predicate": "deployed_on",
+    "object": "line_anmai",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "deployed_on",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "deployed_on",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "deployed_on",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "deployed_on",
+    "object": "line_ehu",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "deployed_on",
+    "object": "line_heize",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "deployed_on",
+    "object": "line_manqiong",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "deployed_on",
+    "object": "line_manka",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "insulation_sleeve",
+    "predicate": "deployed_on",
+    "object": "line_heishang",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "insulation_sleeve",
+    "predicate": "deployed_on",
+    "object": "line_ruoa",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "insulation_sleeve",
+    "predicate": "deployed_on",
+    "object": "line_heimai",
+    "start_year": 6,
+    "end_year": null
+  },
+  {
+    "subject": "anti_bird_baffle",
+    "predicate": "mitigates",
+    "object": "fault_droppings_flashover",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "artificial_nest",
+    "predicate": "mitigates",
+    "object": "fault_nest_shorting",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "insulation_sleeve",
+    "predicate": "mitigates",
+    "object": "fault_body_shorting",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "dynamic_spikes",
+    "predicate": "mitigates",
+    "object": "fault_nest_shorting",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "smart_deterrent",
+    "predicate": "mitigates",
+    "object": "fault_droppings_flashover",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "dynamic_spikes",
+    "predicate": "mitigates",
+    "object": "fault_droppings_flashover",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "occupies_nest",
+    "object": "line_ruozhen",
+    "start_year": 6,
+    "end_year": 7
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "occupies_nest",
+    "object": "line_ruozhen",
+    "start_year": 7,
+    "end_year": 7
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_fault",
+    "object": "fault_droppings_flashover",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "line_ruotang",
+    "predicate": "has_fault",
+    "object": "fault_droppings_flashover",
+    "start_year": 0,
+    "end_year": 0
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_fault",
+    "object": "fault_droppings_flashover",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "line_ruotang",
+    "predicate": "has_fault",
+    "object": "fault_droppings_flashover",
+    "start_year": 1,
+    "end_year": 1
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_fault",
+    "object": "fault_droppings_flashover",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "line_ruotang",
+    "predicate": "has_fault",
+    "object": "fault_droppings_flashover",
+    "start_year": 2,
+    "end_year": 2
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_fault",
+    "object": "fault_droppings_flashover",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_fault",
+    "object": "fault_nest_shorting",
+    "start_year": 3,
+    "end_year": 3
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_fault",
+    "object": "fault_droppings_flashover",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_fault",
+    "object": "fault_nest_shorting",
+    "start_year": 4,
+    "end_year": 4
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_fault",
+    "object": "fault_droppings_flashover",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_fault",
+    "object": "fault_nest_shorting",
+    "start_year": 5,
+    "end_year": 5
+  },
+  {
+    "subject": "line_heishang",
+    "predicate": "has_fault",
+    "object": "fault_body_shorting",
+    "start_year": 3,
+    "end_year": 4
+  },
+  {
+    "subject": "line_heimai",
+    "predicate": "has_fault",
+    "object": "fault_body_shorting",
+    "start_year": 3,
+    "end_year": 4
+  },
+  {
+    "subject": "line_aji",
+    "predicate": "near_habitat",
+    "object": "hab_wetland_marsh",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "near_habitat",
+    "object": "hab_wetland_marsh",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "near_habitat",
+    "object": "hab_alpine_meadow",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heize",
+    "predicate": "near_habitat",
+    "object": "hab_alpine_meadow",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruoa",
+    "predicate": "near_habitat",
+    "object": "hab_alpine_meadow",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "hab_alpine_meadow",
+    "predicate": "supports",
+    "object": "Bu_hemilasius",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "hab_alpine_meadow",
+    "predicate": "supports",
+    "object": "Fa_tinnunculus",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "hab_alpine_meadow",
+    "predicate": "supports",
+    "object": "Mi_migrans",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "hab_wetland_marsh",
+    "predicate": "supports",
+    "object": "Gr_nigricollis",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "hab_wetland_marsh",
+    "predicate": "supports",
+    "object": "An_anser",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "hab_wetland_marsh",
+    "predicate": "supports",
+    "object": "Gr_grus",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "elev_low",
+    "predicate": "elev_range_lo",
+    "object": "val_1500",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "elev_low",
+    "predicate": "elev_range_hi",
+    "object": "val_2800",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "elev_mid",
+    "predicate": "elev_range_lo",
+    "object": "val_2800",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "elev_mid",
+    "predicate": "elev_range_hi",
+    "object": "val_3600",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "elev_high",
+    "predicate": "elev_range_lo",
+    "object": "val_3600",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "elev_high",
+    "predicate": "elev_range_hi",
+    "object": "val_4500",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "elev_alpine",
+    "predicate": "elev_range_lo",
+    "object": "val_4500",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "elev_alpine",
+    "predicate": "elev_range_hi",
+    "object": "val_5600",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_aji",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruotang",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_anmai",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heishang",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heize",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heimai",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruoa",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ehu",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_manqiong",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_manka",
+    "predicate": "at_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "has_elev_min",
+    "object": "val_2800",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "has_elev_max",
+    "object": "val_4500",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "occupies_elevation",
+    "object": "elev_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "occupies_elevation",
+    "object": "elev_alpine",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "has_elev_min",
+    "object": "val_3200",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "has_elev_max",
+    "object": "val_5000",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "occupies_elevation",
+    "object": "elev_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "occupies_elevation",
+    "object": "elev_alpine",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "has_elev_min",
+    "object": "val_3400",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "has_elev_max",
+    "object": "val_4500",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "occupies_elevation",
+    "object": "elev_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "occupies_elevation",
+    "object": "elev_alpine",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "has_elev_min",
+    "object": "val_3500",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "has_elev_max",
+    "object": "val_4800",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "occupies_elevation",
+    "object": "elev_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "occupies_elevation",
+    "object": "elev_alpine",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "has_elev_min",
+    "object": "val_2800",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "has_elev_max",
+    "object": "val_4300",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_tinnunculus",
+    "predicate": "occupies_elevation",
+    "object": "elev_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "has_elev_min",
+    "object": "val_2100",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "has_elev_max",
+    "object": "val_4300",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "occupies_elevation",
+    "object": "elev_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "has_elev_min",
+    "object": "val_2200",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "has_elev_max",
+    "object": "val_5100",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "occupies_elevation",
+    "object": "elev_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "occupies_elevation",
+    "object": "elev_alpine",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "has_elev_min",
+    "object": "val_3000",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "has_elev_max",
+    "object": "val_4800",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "occupies_elevation",
+    "object": "elev_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "occupies_elevation",
+    "object": "elev_alpine",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "has_elev_min",
+    "object": "val_2000",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "has_elev_max",
+    "object": "val_3500",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "St_ciconia",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "has_elev_min",
+    "object": "val_3000",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "has_elev_max",
+    "object": "val_4500",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "occupies_elevation",
+    "object": "elev_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "occupies_elevation",
+    "object": "elev_alpine",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "has_elev_min",
+    "object": "val_2500",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "has_elev_max",
+    "object": "val_4000",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_grus",
+    "predicate": "occupies_elevation",
+    "object": "elev_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ch_dubius",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "La_brunnicephalus",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "occupies_elevation",
+    "object": "elev_mid",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Pl_leucorodia",
+    "predicate": "occupies_elevation",
+    "object": "elev_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "peak_season",
+    "object": "season_Spring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "peak_season",
+    "object": "season_Spring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "peak_season",
+    "object": "season_Summer",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "peak_season",
+    "object": "season_Autumn",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "peak_season",
+    "object": "season_Spring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "peak_season",
+    "object": "season_Summer",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "peak_season",
+    "object": "season_Summer",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "peak_season",
+    "object": "season_Autumn",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "peak_season",
+    "object": "season_Spring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "peak_season",
+    "object": "season_Summer",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_anser",
+    "predicate": "peak_season",
+    "object": "season_Summer",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Ta_ferruginea",
+    "predicate": "peak_season",
+    "object": "season_Summer",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_crecca",
+    "predicate": "peak_season",
+    "object": "season_Winter",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "An_formosa",
+    "predicate": "peak_season",
+    "object": "season_Winter",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "reg_zoige",
+    "predicate": "on_flyway",
+    "object": "flyway_central_asian_indian",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "reg_zoige",
+    "predicate": "on_flyway",
+    "object": "flyway_east_asian_australasian",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "reg_zoige",
+    "predicate": "on_flyway",
+    "object": "flyway_central_asian_indian",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "reg_zoige",
+    "predicate": "on_flyway",
+    "object": "flyway_east_asian_australasian",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "reg_zoige",
+    "predicate": "is_migration_corridor",
+    "object": "corridor_sichuan_tibet",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "hab_wetland_marsh",
+    "predicate": "has_congregation_risk",
+    "object": "risk_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_aji",
+    "predicate": "has_wetland_congestion_risk",
+    "object": "risk_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_wetland_congestion_risk",
+    "object": "risk_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruotang",
+    "predicate": "has_wetland_congestion_risk",
+    "object": "risk_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "has_flight_behavior",
+    "object": "behavior_soaring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_chrysaetos",
+    "predicate": "has_collision_risk_factor",
+    "object": "risk_high_wingspan",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "has_flight_behavior",
+    "object": "behavior_soaring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gy_himalayensis",
+    "predicate": "has_collision_risk_factor",
+    "object": "risk_high_wingspan",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "has_flight_behavior",
+    "object": "behavior_soaring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Fa_cherrug",
+    "predicate": "has_collision_risk_factor",
+    "object": "risk_high_wingspan",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "has_flight_behavior",
+    "object": "behavior_soaring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Bu_hemilasius",
+    "predicate": "has_collision_risk_factor",
+    "object": "risk_high_wingspan",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "has_flight_behavior",
+    "object": "behavior_soaring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Mi_migrans",
+    "predicate": "has_collision_risk_factor",
+    "object": "risk_high_wingspan",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "has_flight_behavior",
+    "object": "behavior_soaring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Aq_nipalensis",
+    "predicate": "has_collision_risk_factor",
+    "object": "risk_high_wingspan",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "has_collision_risk_factor",
+    "object": "risk_high_wingspan",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "peak_season",
+    "object": "season_Spring",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "Gr_nigricollis",
+    "predicate": "is_flagship_species",
+    "object": "reg_zoige",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruozhen",
+    "predicate": "has_collision_risk",
+    "object": "risk_110kV_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruotang",
+    "predicate": "has_collision_risk",
+    "object": "risk_110kV_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_anmai",
+    "predicate": "has_collision_risk",
+    "object": "risk_110kV_high",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_aji",
+    "predicate": "has_collision_risk",
+    "object": "risk_35kV_moderate",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heishang",
+    "predicate": "has_collision_risk",
+    "object": "risk_10kV_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heize",
+    "predicate": "has_collision_risk",
+    "object": "risk_10kV_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_heimai",
+    "predicate": "has_collision_risk",
+    "object": "risk_10kV_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ruoa",
+    "predicate": "has_collision_risk",
+    "object": "risk_10kV_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_ehu",
+    "predicate": "has_collision_risk",
+    "object": "risk_10kV_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_manqiong",
+    "predicate": "has_collision_risk",
+    "object": "risk_10kV_low",
+    "start_year": null,
+    "end_year": null
+  },
+  {
+    "subject": "line_manka",
+    "predicate": "has_collision_risk",
+    "object": "risk_10kV_low",
+    "start_year": null,
+    "end_year": null
+  }
+]
