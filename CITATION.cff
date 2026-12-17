@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Citation metadata for the Zoige bird-powerline temporal knowledge graph replication package."
+title: "Zoige bird-powerline conflict temporal knowledge graph replication package"
+authors:
+  - family-names: "Li"
+    given-names: "Guocai"
+  - family-names: "Yao"
+    given-names: "Lijuan"
+  - family-names: "Liu"
+    given-names: "Yong"
+license: CC-BY-4.0
+keywords:
+  - temporal knowledge graph
+  - bird-powerline conflict
+  - ecological risk assessment
+  - data scarcity

@@ -1,0 +1,7500 @@
+{
+  "model": "TComplEx d=128 epochs=100 seed=42",
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 0,
+  "overall_mrr": 0.7958461867034058,
+  "n_test": 817,
+  "classes": {
+    "Bird species": {
+      "n": 17,
+      "MRR": 0.7254901960784313,
+      "MRR_ci": [
+        0.5784313725490197,
+        0.8627450980392156
+      ],
+      "Hits@1": {
+        "value": 0.5294117647058824,
+        "k": 9,
+        "ci": [
+          0.30963235060004424,
+          0.7383489355759056
+        ]
+      },
+      "Hits@3": {
+        "value": 1.0,
+        "k": 17,
+        "ci": [
+          0.8156818649911483,
+          1.0
+        ]
+      },
+      "Hits@10": {
+        "value": 1.0,
+        "k": 17,
+        "ci": [
+          0.8156818649911483,
+          1.0
+        ]
+      }
+    },
+    "Power line": {
+      "n": 210,
+      "MRR": 0.46209365652388523,
+      "MRR_ci": [
+        0.4186416751091417,
+        0.5073219681863368
+      ],
+      "Hits@1": {
+        "value": 0.23333333333333334,
+        "k": 49,
+        "ci": [
+          0.18123335100028012,
+          0.2950141427380043
+        ]
+      },
+      "Hits@3": {
+        "value": 0.6238095238095238,
+        "k": 131,
+        "ci": [
+          0.5566193190611918,
+          0.686551487417462
+        ]
+      },
+      "Hits@10": {
+        "value": 0.8714285714285714,
+        "k": 183,
+        "ci": [
+          0.8193995418245132,
+          0.9101128776114478
+        ]
+      }
+    },
+    "Fault/target node": {
+      "n": 58,
+      "MRR": 0.896551724137931,
+      "MRR_ci": [
+        0.8448275862068966,
+        0.9482758620689655
+      ],
+      "Hits@1": {
+        "value": 0.7931034482758621,
+        "k": 46,
+        "ci": [
+          0.6723078207851659,
+          0.8774851603050945
+        ]
+      },
+      "Hits@3": {
+        "value": 1.0,
+        "k": 58,
+        "ci": [
+          0.9378821442127971,
+          1.0
+        ]
+      },
+      "Hits@10": {
+        "value": 1.0,
+        "k": 58,
+        "ci": [
+          0.9378821442127971,
+          1.0
+        ]
+      }
+    },
+    "Habitat/elevation/context/attribute": {
+      "n": 532,
+      "MRR": 0.918859649122807,
+      "MRR_ci": [
+        0.9013157894736842,
+        0.9357769423558897
+      ],
+      "Hits@1": {
+        "value": 0.8571428571428571,
+        "k": 456,
+        "ci": [
+          0.8248437162324475,
+          0.8843212685679492
+        ]
+      },
+      "Hits@3": {
+        "value": 0.9887218045112782,
+        "k": 526,
+        "ci": [
+          0.9756151608258116,
+          0.9948211341642051
+        ]
+      },
+      "Hits@10": {
+        "value": 1.0,
+        "k": 532,
+        "ci": [
+          0.9928309787205556,
+          1.0
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_protection",
+      "t": "prot_I",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_protection",
+      "t": "prot_I",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "inhabits",
+      "t": "hab_mountain",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "inhabits",
+      "t": "hab_mountain",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_protection",
+      "t": "prot_I",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_protection",
+      "t": "prot_I",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_protection",
+      "t": "prot_I",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_protection",
+      "t": "prot_I",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "inhabits",
+      "t": "hab_mountain",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "inhabits",
+      "t": "hab_mountain",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "inhabits",
+      "t": "hab_mountain",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "inhabits",
+      "t": "hab_mountain",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_noctua",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_noctua",
+      "r": "has_residency",
+      "t": "res_resident",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_noctua",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_noctua",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_noctua",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_noctua",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_noctua",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_noctua",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "inhabits",
+      "t": "hab_grassland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "has_residency",
+      "t": "res_passage_migrant",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "has_residency",
+      "t": "res_passage_migrant",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "has_protection",
+      "t": "prot_I",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "has_protection",
+      "t": "prot_I",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "has_body_size",
+      "t": "size_medium",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "has_residency",
+      "t": "res_passage_migrant",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "has_residency",
+      "t": "res_passage_migrant",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "has_residency",
+      "t": "res_summer_visitor",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "has_residency",
+      "t": "res_passage_migrant",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "has_residency",
+      "t": "res_passage_migrant",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "has_body_size",
+      "t": "size_small",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "has_residency",
+      "t": "res_passage_migrant",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "has_residency",
+      "t": "res_passage_migrant",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "inhabits",
+      "t": "hab_wetland",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "has_body_size",
+      "t": "size_large",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "has_protection",
+      "t": "prot_II",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "has_voltage",
+      "t": "volt_110",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "has_voltage",
+      "t": "volt_110",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruotang",
+      "r": "has_voltage",
+      "t": "volt_110",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruotang",
+      "r": "has_voltage",
+      "t": "volt_110",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruotang",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruotang",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_anmai",
+      "r": "has_voltage",
+      "t": "volt_110",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_anmai",
+      "r": "has_voltage",
+      "t": "volt_110",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_anmai",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_anmai",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "has_voltage",
+      "t": "volt_35",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "has_voltage",
+      "t": "volt_35",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heishang",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heishang",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heishang",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heishang",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heize",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heize",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heize",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heize",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heimai",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heimai",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heimai",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heimai",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruoa",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruoa",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruoa",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruoa",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ehu",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ehu",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ehu",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ehu",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manqiong",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manqiong",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manqiong",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manqiong",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manka",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manka",
+      "r": "has_voltage",
+      "t": "volt_10",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manka",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manka",
+      "r": "located_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "targets_fault",
+      "t": "fault_droppings_flashover",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "targets_fault",
+      "t": "fault_droppings_flashover",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "has_type",
+      "t": "meas_type_physical_barrier",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "has_type",
+      "t": "meas_type_physical_barrier",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "artificial_nest",
+      "r": "targets_fault",
+      "t": "fault_nest_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "artificial_nest",
+      "r": "targets_fault",
+      "t": "fault_nest_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "artificial_nest",
+      "r": "has_type",
+      "t": "meas_type_attractant",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "artificial_nest",
+      "r": "has_type",
+      "t": "meas_type_attractant",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "targets_fault",
+      "t": "fault_perching",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "targets_fault",
+      "t": "fault_perching",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "has_type",
+      "t": "meas_type_deterrent",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "has_type",
+      "t": "meas_type_deterrent",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hd_video",
+      "r": "targets_fault",
+      "t": "fault_behavior_tracking",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hd_video",
+      "r": "targets_fault",
+      "t": "fault_behavior_tracking",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hd_video",
+      "r": "has_type",
+      "t": "meas_type_monitoring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hd_video",
+      "r": "has_type",
+      "t": "meas_type_monitoring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "targets_fault",
+      "t": "fault_perching",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "targets_fault",
+      "t": "fault_perching",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "has_type",
+      "t": "meas_type_physical_barrier",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "has_type",
+      "t": "meas_type_physical_barrier",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "rotating_deterrent",
+      "r": "targets_fault",
+      "t": "fault_perching",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "rotating_deterrent",
+      "r": "targets_fault",
+      "t": "fault_perching",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "rotating_deterrent",
+      "r": "has_type",
+      "t": "meas_type_deterrent",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "rotating_deterrent",
+      "r": "has_type",
+      "t": "meas_type_deterrent",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "targets_fault",
+      "t": "fault_body_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "targets_fault",
+      "t": "fault_body_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "has_type",
+      "t": "meas_type_physical_barrier",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "has_type",
+      "t": "meas_type_physical_barrier",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "acoustic_deterrent",
+      "r": "targets_fault",
+      "t": "fault_flocking",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "acoustic_deterrent",
+      "r": "targets_fault",
+      "t": "fault_flocking",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "acoustic_deterrent",
+      "r": "has_type",
+      "t": "meas_type_deterrent",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "acoustic_deterrent",
+      "r": "has_type",
+      "t": "meas_type_deterrent",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_noctua",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_noctua",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "migrates_through",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "migrates_through",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "migrates_through",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "migrates_through",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "present_in",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "migrates_through",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "migrates_through",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "migrates_through",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "migrates_through",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Co_corax",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Co_corax",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Co_corax",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Co_corax",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Co_corax",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Co_corax",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Co_corax",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Co_corax",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Co_corax",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Co_corax",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Co_corax",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Co_corax",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Co_corax",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Co_corax",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Co_corax",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Co_corax",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Co_corax",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Pi_pica",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Pi_pica",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Pi_pica",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Pi_pica",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Pi_pica",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Pi_pica",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Pi_pica",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Pi_pica",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Pi_pica",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Pi_pica",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pi_pica",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Pi_pica",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Pi_pica",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Pi_pica",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Pi_pica",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Pi_pica",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Pi_pica",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "nests_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "nests_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "threatens",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "nests_on",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "threatens",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "nests_on",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "threatens",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "nests_on",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "threatens",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "causes",
+      "t": "fault_nest_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "causes",
+      "t": "fault_body_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "causes",
+      "t": "fault_body_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "causes",
+      "t": "fault_body_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "causes",
+      "t": "fault_body_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "causes",
+      "t": "fault_body_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "causes",
+      "t": "fault_body_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Co_corax",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Co_corax",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Pi_pica",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Pi_pica",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "causes",
+      "t": "fault_droppings_flashover",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_anser",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_anser",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gr_grus",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gr_grus",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "St_ciconia",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "St_ciconia",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_formosa",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_formosa",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_crecca",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_crecca",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "threatens",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "threatens",
+      "t": "line_aji",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "competes_with",
+      "t": "Bu_hemilasius",
+      "tau": 7,
+      "target_class": "Bird species",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "competes_with",
+      "t": "Fa_tinnunculus",
+      "tau": 6,
+      "target_class": "Bird species",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "competes_with",
+      "t": "Fa_tinnunculus",
+      "tau": 7,
+      "target_class": "Bird species",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "competes_with",
+      "t": "Bu_hemilasius",
+      "tau": 6,
+      "target_class": "Bird species",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "competes_with",
+      "t": "Bu_hemilasius",
+      "tau": 7,
+      "target_class": "Bird species",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hd_video",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hd_video",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 31,
+      "rr": 0.03225806451612903
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 31,
+      "rr": 0.03225806451612903
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hd_video",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hd_video",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 9,
+      "rr": 0.1111111111111111
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 9,
+      "rr": 0.1111111111111111
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "hd_video",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "hd_video",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_ruotang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 14,
+      "rr": 0.07142857142857142
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 14,
+      "rr": 0.07142857142857142
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "hd_video",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "hd_video",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "deployed_on",
+      "t": "line_anmai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 21,
+      "rr": 0.047619047619047616
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 21,
+      "rr": 0.047619047619047616
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 31,
+      "rr": 0.03225806451612903
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 31,
+      "rr": 0.03225806451612903
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 18,
+      "rr": 0.05555555555555555
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 18,
+      "rr": 0.05555555555555555
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_ehu",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 16,
+      "rr": 0.0625
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_ehu",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 16,
+      "rr": 0.0625
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_heize",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 30,
+      "rr": 0.03333333333333333
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_heize",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 30,
+      "rr": 0.03333333333333333
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_manqiong",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 15,
+      "rr": 0.06666666666666667
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_manqiong",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 15,
+      "rr": 0.06666666666666667
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_manka",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 12,
+      "rr": 0.08333333333333333
+    },
+    {
+      "h": "artificial_nest",
+      "r": "deployed_on",
+      "t": "line_manka",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 12,
+      "rr": 0.08333333333333333
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "deployed_on",
+      "t": "line_heishang",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 39,
+      "rr": 0.02564102564102564
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "deployed_on",
+      "t": "line_heishang",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 39,
+      "rr": 0.02564102564102564
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "deployed_on",
+      "t": "line_ruoa",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 44,
+      "rr": 0.022727272727272728
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "deployed_on",
+      "t": "line_ruoa",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 44,
+      "rr": 0.022727272727272728
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "deployed_on",
+      "t": "line_heimai",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 38,
+      "rr": 0.02631578947368421
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "deployed_on",
+      "t": "line_heimai",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 38,
+      "rr": 0.02631578947368421
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "mitigates",
+      "t": "fault_droppings_flashover",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "anti_bird_baffle",
+      "r": "mitigates",
+      "t": "fault_droppings_flashover",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "artificial_nest",
+      "r": "mitigates",
+      "t": "fault_nest_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "artificial_nest",
+      "r": "mitigates",
+      "t": "fault_nest_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "mitigates",
+      "t": "fault_body_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "insulation_sleeve",
+      "r": "mitigates",
+      "t": "fault_body_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "mitigates",
+      "t": "fault_nest_shorting",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "mitigates",
+      "t": "fault_nest_shorting",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "mitigates",
+      "t": "fault_droppings_flashover",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "smart_deterrent",
+      "r": "mitigates",
+      "t": "fault_droppings_flashover",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "mitigates",
+      "t": "fault_droppings_flashover",
+      "tau": 6,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "dynamic_spikes",
+      "r": "mitigates",
+      "t": "fault_droppings_flashover",
+      "tau": 7,
+      "target_class": "Fault/target node",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "occupies_nest",
+      "t": "line_ruozhen",
+      "tau": 6,
+      "target_class": "Power line",
+      "rank": 77,
+      "rr": 0.012987012987012988
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "occupies_nest",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 54,
+      "rr": 0.018518518518518517
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "occupies_nest",
+      "t": "line_ruozhen",
+      "tau": 7,
+      "target_class": "Power line",
+      "rank": 30,
+      "rr": 0.03333333333333333
+    },
+    {
+      "h": "line_aji",
+      "r": "near_habitat",
+      "t": "hab_wetland_marsh",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "near_habitat",
+      "t": "hab_wetland_marsh",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "near_habitat",
+      "t": "hab_wetland_marsh",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "near_habitat",
+      "t": "hab_wetland_marsh",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "near_habitat",
+      "t": "hab_alpine_meadow",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "near_habitat",
+      "t": "hab_alpine_meadow",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heize",
+      "r": "near_habitat",
+      "t": "hab_alpine_meadow",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heize",
+      "r": "near_habitat",
+      "t": "hab_alpine_meadow",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruoa",
+      "r": "near_habitat",
+      "t": "hab_alpine_meadow",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruoa",
+      "r": "near_habitat",
+      "t": "hab_alpine_meadow",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hab_alpine_meadow",
+      "r": "supports",
+      "t": "Bu_hemilasius",
+      "tau": 6,
+      "target_class": "Bird species",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "hab_alpine_meadow",
+      "r": "supports",
+      "t": "Bu_hemilasius",
+      "tau": 7,
+      "target_class": "Bird species",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "hab_alpine_meadow",
+      "r": "supports",
+      "t": "Fa_tinnunculus",
+      "tau": 6,
+      "target_class": "Bird species",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hab_alpine_meadow",
+      "r": "supports",
+      "t": "Fa_tinnunculus",
+      "tau": 7,
+      "target_class": "Bird species",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hab_alpine_meadow",
+      "r": "supports",
+      "t": "Mi_migrans",
+      "tau": 6,
+      "target_class": "Bird species",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "hab_alpine_meadow",
+      "r": "supports",
+      "t": "Mi_migrans",
+      "tau": 7,
+      "target_class": "Bird species",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "hab_wetland_marsh",
+      "r": "supports",
+      "t": "Gr_nigricollis",
+      "tau": 6,
+      "target_class": "Bird species",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "hab_wetland_marsh",
+      "r": "supports",
+      "t": "Gr_nigricollis",
+      "tau": 7,
+      "target_class": "Bird species",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "hab_wetland_marsh",
+      "r": "supports",
+      "t": "An_anser",
+      "tau": 6,
+      "target_class": "Bird species",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hab_wetland_marsh",
+      "r": "supports",
+      "t": "An_anser",
+      "tau": 7,
+      "target_class": "Bird species",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hab_wetland_marsh",
+      "r": "supports",
+      "t": "Gr_grus",
+      "tau": 6,
+      "target_class": "Bird species",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "hab_wetland_marsh",
+      "r": "supports",
+      "t": "Gr_grus",
+      "tau": 7,
+      "target_class": "Bird species",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "elev_low",
+      "r": "elev_range_lo",
+      "t": "val_1500",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_low",
+      "r": "elev_range_lo",
+      "t": "val_1500",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_low",
+      "r": "elev_range_hi",
+      "t": "val_2800",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_low",
+      "r": "elev_range_hi",
+      "t": "val_2800",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_mid",
+      "r": "elev_range_lo",
+      "t": "val_2800",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_mid",
+      "r": "elev_range_lo",
+      "t": "val_2800",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_mid",
+      "r": "elev_range_hi",
+      "t": "val_3600",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_mid",
+      "r": "elev_range_hi",
+      "t": "val_3600",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_high",
+      "r": "elev_range_lo",
+      "t": "val_3600",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_high",
+      "r": "elev_range_lo",
+      "t": "val_3600",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_high",
+      "r": "elev_range_hi",
+      "t": "val_4500",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_high",
+      "r": "elev_range_hi",
+      "t": "val_4500",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_alpine",
+      "r": "elev_range_lo",
+      "t": "val_4500",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_alpine",
+      "r": "elev_range_lo",
+      "t": "val_4500",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_alpine",
+      "r": "elev_range_hi",
+      "t": "val_5600",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "elev_alpine",
+      "r": "elev_range_hi",
+      "t": "val_5600",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruotang",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruotang",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_anmai",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_anmai",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heishang",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heishang",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heize",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heize",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heimai",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heimai",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruoa",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruoa",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ehu",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ehu",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manqiong",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manqiong",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manka",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manka",
+      "r": "at_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_elev_min",
+      "t": "val_2800",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_elev_min",
+      "t": "val_2800",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_elev_max",
+      "t": "val_4500",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_elev_max",
+      "t": "val_4500",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_elev_min",
+      "t": "val_3200",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_elev_min",
+      "t": "val_3200",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_elev_max",
+      "t": "val_5000",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_elev_max",
+      "t": "val_5000",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_elev_min",
+      "t": "val_3400",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_elev_min",
+      "t": "val_3400",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_elev_max",
+      "t": "val_4500",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_elev_max",
+      "t": "val_4500",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_elev_min",
+      "t": "val_3500",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_elev_min",
+      "t": "val_3500",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_elev_max",
+      "t": "val_4800",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_elev_max",
+      "t": "val_4800",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "has_elev_min",
+      "t": "val_2800",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "has_elev_min",
+      "t": "val_2800",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "has_elev_max",
+      "t": "val_4300",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "has_elev_max",
+      "t": "val_4300",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Fa_tinnunculus",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_elev_min",
+      "t": "val_2100",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_elev_min",
+      "t": "val_2100",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_elev_max",
+      "t": "val_4300",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_elev_max",
+      "t": "val_4300",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_elev_min",
+      "t": "val_2200",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_elev_min",
+      "t": "val_2200",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_elev_max",
+      "t": "val_5100",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_elev_max",
+      "t": "val_5100",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_elev_min",
+      "t": "val_3000",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_elev_min",
+      "t": "val_3000",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_elev_max",
+      "t": "val_4800",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_elev_max",
+      "t": "val_4800",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "has_elev_min",
+      "t": "val_2000",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "has_elev_min",
+      "t": "val_2000",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "has_elev_max",
+      "t": "val_3500",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "has_elev_max",
+      "t": "val_3500",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "St_ciconia",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "St_ciconia",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_anser",
+      "r": "has_elev_min",
+      "t": "val_3000",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "has_elev_min",
+      "t": "val_3000",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "has_elev_max",
+      "t": "val_4500",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "has_elev_max",
+      "t": "val_4500",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "An_anser",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "h": "An_anser",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_anser",
+      "r": "occupies_elevation",
+      "t": "elev_alpine",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gr_grus",
+      "r": "has_elev_min",
+      "t": "val_2500",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "has_elev_min",
+      "t": "val_2500",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "has_elev_max",
+      "t": "val_4000",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "has_elev_max",
+      "t": "val_4000",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gr_grus",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gr_grus",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_grus",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Gr_grus",
+      "r": "occupies_elevation",
+      "t": "elev_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "An_anser",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "An_anser",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_formosa",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_formosa",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_crecca",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Ch_dubius",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "La_brunnicephalus",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "occupies_elevation",
+      "t": "elev_mid",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Pl_leucorodia",
+      "r": "occupies_elevation",
+      "t": "elev_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "peak_season",
+      "t": "season_Spring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "peak_season",
+      "t": "season_Spring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "peak_season",
+      "t": "season_Spring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "peak_season",
+      "t": "season_Spring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "peak_season",
+      "t": "season_Autumn",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "peak_season",
+      "t": "season_Autumn",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "peak_season",
+      "t": "season_Spring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "peak_season",
+      "t": "season_Spring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "peak_season",
+      "t": "season_Autumn",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "peak_season",
+      "t": "season_Autumn",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "peak_season",
+      "t": "season_Spring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "peak_season",
+      "t": "season_Spring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "An_anser",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_anser",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Ta_ferruginea",
+      "r": "peak_season",
+      "t": "season_Summer",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "peak_season",
+      "t": "season_Winter",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_crecca",
+      "r": "peak_season",
+      "t": "season_Winter",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "peak_season",
+      "t": "season_Winter",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "An_formosa",
+      "r": "peak_season",
+      "t": "season_Winter",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "reg_zoige",
+      "r": "on_flyway",
+      "t": "flyway_central_asian_indian",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "reg_zoige",
+      "r": "on_flyway",
+      "t": "flyway_central_asian_indian",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "reg_zoige",
+      "r": "on_flyway",
+      "t": "flyway_east_asian_australasian",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "reg_zoige",
+      "r": "on_flyway",
+      "t": "flyway_east_asian_australasian",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "reg_zoige",
+      "r": "on_flyway",
+      "t": "flyway_central_asian_indian",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "reg_zoige",
+      "r": "on_flyway",
+      "t": "flyway_central_asian_indian",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "reg_zoige",
+      "r": "on_flyway",
+      "t": "flyway_east_asian_australasian",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "reg_zoige",
+      "r": "on_flyway",
+      "t": "flyway_east_asian_australasian",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "h": "reg_zoige",
+      "r": "is_migration_corridor",
+      "t": "corridor_sichuan_tibet",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "reg_zoige",
+      "r": "is_migration_corridor",
+      "t": "corridor_sichuan_tibet",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hab_wetland_marsh",
+      "r": "has_congregation_risk",
+      "t": "risk_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "hab_wetland_marsh",
+      "r": "has_congregation_risk",
+      "t": "risk_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "has_wetland_congestion_risk",
+      "t": "risk_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "has_wetland_congestion_risk",
+      "t": "risk_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "has_wetland_congestion_risk",
+      "t": "risk_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "has_wetland_congestion_risk",
+      "t": "risk_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruotang",
+      "r": "has_wetland_congestion_risk",
+      "t": "risk_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruotang",
+      "r": "has_wetland_congestion_risk",
+      "t": "risk_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_chrysaetos",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gy_himalayensis",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Fa_cherrug",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Bu_hemilasius",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Mi_migrans",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_flight_behavior",
+      "t": "behavior_soaring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Aq_nipalensis",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "has_collision_risk_factor",
+      "t": "risk_high_wingspan",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "peak_season",
+      "t": "season_Spring",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "peak_season",
+      "t": "season_Spring",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "is_flagship_species",
+      "t": "reg_zoige",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "Gr_nigricollis",
+      "r": "is_flagship_species",
+      "t": "reg_zoige",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "has_collision_risk",
+      "t": "risk_110kV_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruozhen",
+      "r": "has_collision_risk",
+      "t": "risk_110kV_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruotang",
+      "r": "has_collision_risk",
+      "t": "risk_110kV_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruotang",
+      "r": "has_collision_risk",
+      "t": "risk_110kV_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_anmai",
+      "r": "has_collision_risk",
+      "t": "risk_110kV_high",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_anmai",
+      "r": "has_collision_risk",
+      "t": "risk_110kV_high",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "has_collision_risk",
+      "t": "risk_35kV_moderate",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_aji",
+      "r": "has_collision_risk",
+      "t": "risk_35kV_moderate",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heishang",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heishang",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heize",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heize",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heimai",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_heimai",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruoa",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ruoa",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ehu",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_ehu",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manqiong",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manqiong",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manka",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 6,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "h": "line_manka",
+      "r": "has_collision_risk",
+      "t": "risk_10kV_low",
+      "tau": 7,
+      "target_class": "Habitat/elevation/context/attribute",
+      "rank": 1,
+      "rr": 1.0
+    }
+  ],
+  "MRR_difference_bird_minus_line": {
+    "value": 0.2633965395545461,
+    "note": "difference of unpaired group means; group-level bootstrap CI reported below",
+    "ci": [
+      0.12048899120503699,
+      0.40639180242338985
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+entity_id,class,provenance
+meas_type_attractant,Asset attribute,DER
+meas_type_deterrent,Asset attribute,DER
+meas_type_monitoring,Asset attribute,DER
+meas_type_physical_barrier,Asset attribute,DER
+volt_10,Asset attribute,DER
+volt_110,Asset attribute,DER
+volt_35,Asset attribute,DER
+An_anser,Bird species,SURV
+An_crecca,Bird species,SURV
+An_formosa,Bird species,SURV
+An_noctua,Bird species,SURV
+Aq_chrysaetos,Bird species,SURV
+Aq_nipalensis,Bird species,SURV
+Bu_hemilasius,Bird species,SURV
+Ch_dubius,Bird species,SURV
+Co_corax,Bird species,SURV
+Fa_cherrug,Bird species,SURV
+Fa_tinnunculus,Bird species,SURV
+Gr_grus,Bird species,SURV
+Gr_nigricollis,Bird species,SURV
+Gy_himalayensis,Bird species,SURV
+La_brunnicephalus,Bird species,SURV
+Mi_migrans,Bird species,SURV
+Pi_pica,Bird species,SURV
+Pl_leucorodia,Bird species,SURV
+St_ciconia,Bird species,SURV
+Ta_ferruginea,Bird species,SURV
+behavior_soaring,Ecological attribute,SURV/DER
+corridor_sichuan_tibet,Ecological attribute,SURV/DER
+flyway_central_asian_indian,Ecological attribute,SURV/DER
+flyway_east_asian_australasian,Ecological attribute,SURV/DER
+prot_I,Ecological attribute,SURV/DER
+prot_II,Ecological attribute,SURV/DER
+res_passage_migrant,Ecological attribute,SURV/DER
+res_resident,Ecological attribute,SURV/DER
+res_summer_visitor,Ecological attribute,SURV/DER
+size_large,Ecological attribute,SURV/DER
+size_medium,Ecological attribute,SURV/DER
+size_small,Ecological attribute,SURV/DER
+elev_alpine,Elevation,SURV
+elev_high,Elevation,SURV
+elev_low,Elevation,SURV
+elev_mid,Elevation,SURV
+val_1500,Elevation,SURV
+val_2000,Elevation,SURV
+val_2100,Elevation,SURV
+val_2200,Elevation,SURV
+val_2500,Elevation,SURV
+val_2800,Elevation,SURV
+val_3000,Elevation,SURV
+val_3200,Elevation,SURV
+val_3400,Elevation,SURV
+val_3500,Elevation,SURV
+val_3600,Elevation,SURV
+val_4000,Elevation,SURV
+val_4300,Elevation,SURV
+val_4500,Elevation,SURV
+val_4800,Elevation,SURV
+val_5000,Elevation,SURV
+val_5100,Elevation,SURV
+val_5600,Elevation,SURV
+fault_body_shorting,Fault type,OPS
+fault_droppings_flashover,Fault type,OPS
+fault_nest_shorting,Fault type,OPS
+fault_perching,Fault type,OPS
+fault_behavior_tracking,Fault/target node,OPS
+fault_flocking,Fault/target node,OPS
+hab_alpine_meadow,Habitat,SURV
+hab_grassland,Habitat,SURV
+hab_mountain,Habitat,SURV
+hab_wetland,Habitat,SURV
+hab_wetland_marsh,Habitat,SURV
+acoustic_deterrent,Mitigation measure,OPS
+anti_bird_baffle,Mitigation measure,OPS
+artificial_nest,Mitigation measure,OPS
+dynamic_spikes,Mitigation measure,OPS
+hd_video,Mitigation measure,OPS
+insulation_sleeve,Mitigation measure,OPS
+rotating_deterrent,Mitigation measure,OPS
+smart_deterrent,Mitigation measure,OPS
+line_aji,Power line,OPS
+line_anmai,Power line,OPS
+line_ehu,Power line,OPS
+line_heimai,Power line,OPS
+line_heishang,Power line,OPS
+line_heize,Power line,OPS
+line_manka,Power line,OPS
+line_manqiong,Power line,OPS
+line_ruoa,Power line,OPS
+line_ruotang,Power line,OPS
+line_ruozhen,Power line,OPS
+risk_10kV_low,Risk label,DER
+risk_110kV_high,Risk label,DER
+risk_35kV_moderate,Risk label,DER
+risk_high,Risk label,DER
+risk_high_wingspan,Risk label,DER
+season_Autumn,Season,SURV
+season_Spring,Season,SURV
+season_Summer,Season,SURV
+season_Winter,Season,SURV
+reg_zoige,Study area,STUDY

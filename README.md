@@ -1,86 +1,119 @@
-# Zoige Bird-Powerline Temporal Knowledge Graph
+# Zoige bird–powerline conflict temporal knowledge graph: replication package
 
-A temporal knowledge graph encoding bird species, power-line infrastructure, protective measures, and their interactions in the Zoige Wetland, Sichuan, China (2017–2024).
+This repository contains the derived, de-identified data and Python analysis code for the manuscript:
 
-## Overview
+> **Assessing bird–powerline conflict in the Zoige alpine wetland: a knowledge-graph approach under data scarcity**  
+> Yong Liu, Lijuan Yao, Guocai Li
 
-| Property | Value |
-|----------|-------|
-| Entities | 101 |
-| Relations | 35 |
-| Temporal snapshots | 8 (2017–2024) |
-| Basic triples | 1,187 |
-| Temporal triples (with time) | 3,110 |
-| Domain | Bird–powerline conflict risk assessment |
+It reproduces the graph constructed from operational records and published ecological surveys, the chronological link-prediction experiments, trivial baselines, matched enrichment comparison, leave-one-line-out evaluation, species-label permutation null, per-target-entity confidence intervals, and hyperparameter validation sweeps.
 
-## Data Files
+## Repository contents
 
-| File | Format | Description |
-|------|--------|-------------|
-| `data/triples_basic.csv` | CSV | Core knowledge graph triples (1,187) |
-| `data/triples_enriched.csv` | CSV | Enriched KG with literature-injected triples |
-| `data/triples.json` | JSON | Enriched KG in JSON format |
-| `data/triples_tensor.npz` | NumPy | Tensor triples (h, r, t, τ) for ML models |
-| `data/entities.csv` | CSV | Entity catalogue (101 entities) |
-| `data/relations.csv` | CSV | Relation catalogue (35 relations) |
-| `data/id_mappings.json` | JSON | Entity and relation integer ID mappings |
-
-## Entity Types
-
-| Type | Count | Examples |
-|------|:-----:|----------|
-| Bird species | 20 | 大鵟, 草原雕, 黑颈鹤, 高山兀鹫 |
-| Power lines | 11 | 若真线, 阿吉线, 黑上线 |
-| Measures | 8 | 动态防鸟刺, 仿生人工鸟巢, 绝缘包裹 |
-| Fault types | 4 | 鸟粪污闪, 鸟巢短路, 鸟体短接, 鸟啄 |
-| Habitat/terrain | 22 | 高寒草甸, 湿地, 林地 |
-| External threats | 4 | 气候变化, 治理工程, 风电开发 |
-
-## Data Sources
-
-- Power-grid fault records (若尔盖 110 kV lines, 2017–2024)
-- Four peer-reviewed avian biodiversity surveys (Sichuan region)
-- Project deployment reports (measure deployment records, 2020–2023)
-- Literature-derived enrichment triples
-
-## Usage
-
-### Loading the data
-```python
-import csv, json, numpy as np
-
-# Load triples
-with open('data/triples_enriched.csv') as f:
-    reader = csv.DictReader(f)
-    triples = list(reader)
-print(f"Loaded {len(triples)} triples")
-
-# Load tensor for ML
-tensor = np.load('data/triples_tensor.npz')
-print(f"Tensor: heads={tensor['heads'].shape}, timestamps={tensor['timestamps'].shape}")
-
-# Load ID mappings
-with open('data/id_mappings.json') as f:
-    mappings = json.load(f)
-print(f"Entities: {len(mappings['entity_to_id'])}, Relations: {len(mappings['relation_to_id'])}")
+```
+.
+├── README.md
+├── LICENSE                 # CC BY 4.0 for derived data/code; raw records restricted
+├── CITATION.cff
+├── requirements.txt
+├── src/
+│   ├── kg_data.py          # de-identified KG construction and tensor expansion
+│   ├── tkg_embedding.py    # TComplEx implementation
+│   └── baselines.py        # ComplEx, DistMult, TuckER-T and ablations
+├── cluster/
+│   ├── experiments_revision.py     # main protocol: paired tests, enriched vs base, LOO
+│   ├── hyperparam_sweep.py         # 2022-validation dimension/epoch sweep
+│   ├── permutation_null.py         # species-label permutation null
+│   ├── entity_type_ci.py           # per-target MRR/Hits CIs
+│   ├── replication_icews.py        # ICEWS14 boundary test (raw ICEWS data not bundled)
+│   ├── revision_results.json
+│   ├── hyperparam_sweep_results.json
+│   ├── permutation_null_results.json
+│   ├── entity_type_ci_results.json
+│   └── replication_results.json
+├── data/
+│   └── derived/
+│       ├── entities.csv            # 101 entities with class and provenance
+│       ├── relations.csv           # 35 relations with facts/tensor-entry counts
+│       ├── kg_facts.csv            # 1,187 de-identified graph facts
+│       ├── line_features.csv       # 12-dim full and planning-time line vectors
+│       └── annual_faults.csv       # line-year aggregated, de-identified fault table
+├── figures/
+│   ├── fig3_baselines.png
+│   ├── fig4_threats.png
+│   ├── fig5_trend.png
+│   ├── fig6_multihop.png
+│   ├── fig_null_mrr.png
+│   └── fig_hyperparam_validation.png
+└── scripts/
+    ├── export_derived_tables.py    # regenerate data/derived/*.csv
+    └── plot_figures.py             # regenerate the two result figures from JSON
 ```
 
-### Running validation
+## Environment and installation
+
+Tested with Python 3.12 and NumPy/Matplotlib. Install dependencies:
+
 ```bash
-cd code
-python validate.py
+python -m pip install -r requirements.txt
 ```
 
-## Citation
+## Reproduction commands
 
-If you use this dataset, please cite:
+Run from the repository root:
 
+```bash
+# 1. Regenerate derived CSV tables (optional; data/derived is included)
+python scripts/export_derived_tables.py
+
+# 2. Main protocol experiments (chronological test, trivial baselines,
+#    matched enrichment comparison, leave-one-line-out)
+python cluster/experiments_revision.py
+
+# 3. Validation-split hyperparameter sweep (d and epochs; 3 seeds)
+python cluster/hyperparam_sweep.py
+
+# 4. Species-label permutation null (N = 10,000)
+python cluster/permutation_null.py --n-perm 10000
+
+# 5. Per-target-entity MRR/Hits with bootstrap and Wilson CIs
+python cluster/entity_type_ci.py
+
+# 6. Figures
+python scripts/plot_figures.py
 ```
-Li, G. et al. (2026). A temporal knowledge graph of bird–powerline conflict risk
-in the Zoige Wetland: construction, validation, and potential applications.
-Data in Brief.
+
+Approximate runtimes on a modern laptop: `permutation_null.py` about 40 s; `entity_type_ci.py` about 30 s; `hyperparam_sweep.py` a few minutes (8 workers); `experiments_revision.py` several minutes.
+
+### ICEWS14 boundary test (optional)
+
+The ICEWS14 benchmark is not redistributed here (standard external dataset). To reproduce `cluster/replication_results.json`, place `icews14_train.txt` and `icews14_test.txt` at `/tmp/opencode/` as expected by `cluster/replication_icews.py`, then run:
+
+```bash
+python cluster/replication_icews.py
 ```
 
-## License
+The existing `cluster/replication_results.json` records the reported ICEWS14 proxy result (2,035 test queries; ComplEx−TComplEx mean per-query difference +0.036, Wilcoxon p<0.0001).
 
-CC BY 4.0
+## Data provenance and claim limits
+
+- **Operational fault and mitigation records** come from the State Grid Zoige Bird Protection and Power Line Safety Project (2017–2024). Raw records contain grid-operational information and are **not** publicly redistributed; only derived, de-identified, aggregated tables are included (`data/derived/annual_faults.csv`).
+- **Published ecological priors** come from the cited Zoige reserve survey and regional avian surveys/trait literature; `data/derived/entities.csv` and `relations.csv` document the provenance class of every entity and relation (OPS, SURV, SURV/DER, DER, STUDY).
+- The graph contains **101 entities, 35 relations, 1,187 distinct facts** (3,110 timestamped tensor entries after year allocation).
+- **No independent external species- or line-level validation dataset was available**; all internal holds are explicitly identified as internal (chronological test, leave-one-line-out, ICEWS14 regime boundary test). Threat scores are model-derived ecological–behavioural proximity rankings, not calibrated risk probabilities, and the threat list is offered as a within-system hypothesis for future fieldwork.
+- The 2017–2019 system-level fault log records 62 trips; 48 (77.4%) are line-attributed in the annual table and 14 (22.6%) lack line attribution and are excluded. No monthly/seasonal/per-event line-level series is present in the available operator export.
+
+## Key result summaries in `cluster/`
+
+- `revision_results.json`: main baseline/paired-test, matched enrichment, and leave-one-line-out results.
+- `hyperparam_sweep_results.json`: 2022-validation and test MRR over `d ∈ {32,64,128,256}` and `epochs ∈ {25,50,100,200}`, 3 seeds (validation MRR 0.8316–0.8305 across dimension and 0.8305–0.8298 across epochs; no monotonic gain).
+- `permutation_null_results.json`: species-label permutation null (N=10,000): null mean 0.6009, SD 0.0205, 95% interval [0.5628, 0.6425]; observed fixed-seed MRR 0.7943; empirical p=1/10,001; z=9.45.
+- `entity_type_ci_results.json`: per-target-type MRR/Hits@k with bootstrap/Wilson CIs (bird n=17 MRR 0.725 [0.578, 0.863]; power line n=210 MRR 0.462 [0.419, 0.507]).
+- `replication_results.json`: ICEWS14 boundary-test summary.
+
+## Code snapshot
+
+This package corresponds to the AEER manuscript revision of December 2026. If you upload this directory to GitHub, update the commit hash cited in the manuscript Appendix A.9 (and Data availability statement) to the new repository commit.
+
+## Contact
+
+Corresponding author: Guocai Li, College of Electrical Engineering, Sichuan University — `liguocai@scu.edu.cn`.

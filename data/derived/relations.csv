@@ -1,0 +1,37 @@
+relation,category,facts,tensor_entries
+competes_with,Biotic interaction,3,17
+near_habitat,Biotic interaction,5,40
+supports,Biotic interaction,6,48
+elev_range_hi,Habitat/elevation,4,32
+elev_range_lo,Habitat/elevation,4,32
+has_elev_max,Habitat/elevation,11,88
+has_elev_min,Habitat/elevation,11,88
+inhabits,Habitat/elevation,20,160
+occupies_elevation,Habitat/elevation,48,384
+deployed_on,Infrastructure,30,74
+has_type,Infrastructure,8,64
+has_voltage,Infrastructure,11,88
+mitigates,Infrastructure,6,48
+targets_fault,Infrastructure,8,64
+has_collision_risk,Risk/context,11,88
+has_congregation_risk,Risk/context,1,8
+has_wetland_congestion_risk,Risk/context,3,24
+is_flagship_species,Risk/context,1,8
+has_body_size,Species trait,20,160
+has_collision_risk_factor,Species trait,7,56
+has_flight_behavior,Species trait,6,48
+has_protection,Species trait,13,104
+has_residency,Species trait,20,160
+at_elevation,Temporal/spatial,11,88
+is_migration_corridor,Temporal/spatial,1,8
+located_in,Temporal/spatial,11,88
+migrates_through,Temporal/spatial,32,32
+on_flyway,Temporal/spatial,4,32
+peak_season,Temporal/spatial,15,120
+present_in,Temporal/spatial,128,128
+causes,Threat/fault,120,120
+has_fault,Threat/fault,14,16
+nests_on,Threat/fault,240,240
+occupies_nest,Threat/fault,2,3
+threatens,Threat/fault,352,352
+TOTAL,,1187,3110
