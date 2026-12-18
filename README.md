@@ -1,8 +1,6 @@
 # Zoige bird–powerline conflict temporal knowledge graph: replication package
 
-This repository contains the derived, de-identified data and Python analysis code for the manuscript:
-
-> **Assessing bird–powerline conflict in the Zoige alpine wetland: a knowledge-graph approach under data scarcity**  
+This repository contains the derived, de-identified data and Python analysis code for the manuscript
 
 It reproduces the graph constructed from operational records and published ecological surveys, the chronological link-prediction experiments, trivial baselines, matched enrichment comparison, leave-one-line-out evaluation, species-label permutation null, per-target-entity confidence intervals, and hyperparameter validation sweeps.
 
