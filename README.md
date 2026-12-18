@@ -3,7 +3,6 @@
 This repository contains the derived, de-identified data and Python analysis code for the manuscript:
 
 > **Assessing bird–powerline conflict in the Zoige alpine wetland: a knowledge-graph approach under data scarcity**  
-> Yong Liu, Lijuan Yao, Guocai Li
 
 It reproduces the graph constructed from operational records and published ecological surveys, the chronological link-prediction experiments, trivial baselines, matched enrichment comparison, leave-one-line-out evaluation, species-label permutation null, per-target-entity confidence intervals, and hyperparameter validation sweeps.
 
@@ -114,6 +113,3 @@ The existing `cluster/replication_results.json` records the reported ICEWS14 pro
 
 This package corresponds to the AEER manuscript revision of December 2026. If you upload this directory to GitHub, update the commit hash cited in the manuscript Appendix A.9 (and Data availability statement) to the new repository commit.
 
-## Contact
-
-Corresponding author: Guocai Li, College of Electrical Engineering, Sichuan University — `liguocai@scu.edu.cn`.
